@@ -1,0 +1,7 @@
+# TripSync — https://gkm563.github.io/TripSync/
+User-agent: *
+Allow: /
+Disallow: /TripSync/app/
+Disallow: /TripSync/reset/
+
+Sitemap: https://gkm563.github.io/TripSync/sitemap.xml

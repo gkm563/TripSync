@@ -1,0 +1,61 @@
+{
+  "id": "/TripSync/",
+  "name": "TripSync — Group trip ledger",
+  "short_name": "TripSync",
+  "description": "Track who paid for the group, approve expenses together and settle in one tap. Free, with no ads and no admin portal.",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "start_url": "/TripSync/",
+  "scope": "/TripSync/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#070b16",
+  "theme_color": "#070b16",
+  "categories": [
+    "finance",
+    "travel",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/TripSync/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/TripSync/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/TripSync/screens/06-dashboard-810.webp",
+      "sizes": "810x1800",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "TripSync dashboard screen"
+    },
+    {
+      "src": "/TripSync/screens/07-settlement-810.webp",
+      "sizes": "810x1800",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "TripSync settlement screen"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Download for Android",
+      "short_name": "Download",
+      "url": "/TripSync/download/"
+    },
+    {
+      "name": "Open web dashboard",
+      "short_name": "Dashboard",
+      "url": "/TripSync/app/"
+    }
+  ]
+}
