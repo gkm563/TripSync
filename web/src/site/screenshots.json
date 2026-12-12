@@ -1,0 +1,37 @@
+[
+  {
+    "id": "01-activity",
+    "width": 1080,
+    "height": 2400
+  },
+  {
+    "id": "02-profile",
+    "width": 1080,
+    "height": 2400
+  },
+  {
+    "id": "03-new-expense",
+    "width": 1080,
+    "height": 2400
+  },
+  {
+    "id": "04-notifications",
+    "width": 1080,
+    "height": 2400
+  },
+  {
+    "id": "05-expenses",
+    "width": 1080,
+    "height": 2400
+  },
+  {
+    "id": "06-dashboard",
+    "width": 1080,
+    "height": 2400
+  },
+  {
+    "id": "07-settlement",
+    "width": 1080,
+    "height": 2400
+  }
+]

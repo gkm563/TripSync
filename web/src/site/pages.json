@@ -1,0 +1,74 @@
+[
+  {
+    "key": "home",
+    "path": "/",
+    "title": "TripSync — Free Group Trip Expense & Settlement App",
+    "description": "Track who paid for the group, approve expenses together and settle in one tap. TripSync is a free group trip expense tracker for Android and web. No ads, no subscriptions, no admin portal.",
+    "priority": 1.0,
+    "changefreq": "weekly"
+  },
+  {
+    "key": "features",
+    "path": "/features/",
+    "title": "TripSync Features — Voting, Audit Trail & Settlements",
+    "description": "Majority-vote expense approvals, a tamper-proof audit trail, duplicate detection, offline sync, PDF and Excel exports, and a settlement engine that minimises transfers.",
+    "priority": 0.9,
+    "changefreq": "monthly"
+  },
+  {
+    "key": "download",
+    "path": "/download/",
+    "title": "Download TripSync for Android — Free Group Expense App",
+    "description": "Download the TripSync Android APK, install it in three steps and start a free group trip ledger. Includes file size, SHA-256 fingerprint and install help.",
+    "priority": 0.9,
+    "changefreq": "weekly"
+  },
+  {
+    "key": "support",
+    "path": "/support/",
+    "title": "Support TripSync — Help Ship the App to Google Play",
+    "description": "TripSync is free, with no ads or subscriptions. If it saved you an awkward settlement, you can leave an optional tip that goes directly to the solo developer.",
+    "priority": 0.7,
+    "changefreq": "monthly"
+  },
+  {
+    "key": "developers",
+    "path": "/developers/",
+    "title": "Meet the Maker — Gautam Kumar Maurya | TripSync",
+    "description": "TripSync was designed and built from scratch by Gautam Kumar Maurya, with logic help from Praveen Singh and field testing by Rohit and Rahul. Read the story and the stack.",
+    "priority": 0.7,
+    "changefreq": "monthly"
+  },
+  {
+    "key": "privacy",
+    "path": "/privacy/",
+    "title": "Privacy Policy — No Admin Portal, No Ad Trackers | TripSync",
+    "description": "How TripSync handles your data: Google and email sign-in, Firebase storage, no advertising trackers, no admin portal and no developer access to your trips.",
+    "priority": 0.5,
+    "changefreq": "yearly"
+  },
+  {
+    "key": "terms",
+    "path": "/terms/",
+    "title": "Terms of Use | TripSync",
+    "description": "Plain-language terms for using the TripSync Android app and web dashboard, including acceptable use, donations, the MIT licence and the no-warranty disclaimer.",
+    "priority": 0.4,
+    "changefreq": "yearly"
+  },
+  {
+    "key": "contact",
+    "path": "/contact/",
+    "title": "Contact TripSync — Support & Feedback",
+    "description": "Report a bug, request a feature, ask about privacy or discuss a partnership. Contact the TripSync developer directly by email or through GitHub issues.",
+    "priority": 0.5,
+    "changefreq": "yearly"
+  },
+  {
+    "key": "changelog",
+    "path": "/changelog/",
+    "title": "Changelog — What's New in TripSync",
+    "description": "Release notes for TripSync: web dashboard, offline sync, profile and UPI payouts, notifications, minority-window fixes and the Android 1.0.0 build.",
+    "priority": 0.5,
+    "changefreq": "monthly"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  { "from": "/pricing/", "to": "/support/" },
+  { "from": "/desktop/", "to": "/app/" },
+  { "from": "/mobile/", "to": "/download/" },
+  { "from": "/business/", "to": "/features/" },
+  { "from": "/education/", "to": "/features/" },
+  { "from": "/about/", "to": "/developers/" },
+  { "from": "/story/", "to": "/developers/" },
+  { "from": "/developers", "to": "/developers/" },
+  { "from": "/developer/", "to": "/developers/" },
+  { "from": "/blog/", "to": "/changelog/" },
+  { "from": "/press/", "to": "/developers/" },
+  { "from": "/legal/", "to": "/privacy/" }
+]
