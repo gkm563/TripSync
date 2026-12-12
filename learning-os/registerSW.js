@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/TripSync/learning-os/sw.js', { scope: '/TripSync/learning-os/' })})}
