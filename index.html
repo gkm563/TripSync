@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#070b16" />
+    <meta name="theme-color" content="#f6f8fc" />
     <link rel="icon" type="image/png" sizes="32x32" href="/TripSync/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="48x48" href="/TripSync/favicon-48.png" />
     <link rel="apple-touch-icon" href="/TripSync/apple-touch-icon.png" />
@@ -12,12 +12,12 @@
     <meta name="application-name" content="TripSync" />
     <meta name="apple-mobile-web-app-title" content="TripSync" />
     <meta name="format-detection" content="telephone=no" />
-    <style>html{background:#070b16}html[data-theme=light]{background:#f6f8fc}</style>
+    <style>html{background:#f6f8fc}html[data-theme=dark]{background:#070b16}</style>
     <script>
       (function () {
         try {
           var stored = localStorage.getItem('tripsync-theme');
-          var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var dark = stored === 'dark';
           document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
           var meta = document.querySelector('meta[name="theme-color"]');
           if (meta) meta.setAttribute('content', dark ? '#070b16' : '#f6f8fc');
